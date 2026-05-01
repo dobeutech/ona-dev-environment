@@ -1,0 +1,11 @@
+{
+  "name": "ona-dev-environment",
+  "description": "Spin up and manage Ona (formerly Gitpod) cloud dev environments via Personal Access Token from Cowork — create environments from a Git repo URL or Project, list/start/stop/delete, manage prebuilds for fast startup, and run idle-env cleanup as a scheduled task.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jeremy Williams",
+    "email": "jswilliamstu@gmail.com"
+  },
+  "license": "MIT",
+  "skills": "./skills"
+}

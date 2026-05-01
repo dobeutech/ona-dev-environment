@@ -1,0 +1,30 @@
+{
+  "name": "ona-dev-environment",
+  "owner": {
+    "name": "Jeremy Williams",
+    "email": "jswilliamstu@gmail.com"
+  },
+  "metadata": {
+    "description": "Cowork plugin for managing Ona (formerly Gitpod) cloud dev environments via PAT",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ona-dev-environment",
+      "description": "Spin up, manage, and connect to remote containerized dev environments on Ona via Personal Access Token. Create from Git repo URL or Project, manage lifecycle (start/stop/delete), trigger prebuilds for fast startup, and run idle-env cleanup as a scheduled task.",
+      "source": "./",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "developer-tools",
+      "keywords": [
+        "ona",
+        "gitpod",
+        "dev-environment",
+        "devcontainer",
+        "cloud-ide",
+        "remote-development",
+        "containerized"
+      ]
+    }
+  ]
+}
